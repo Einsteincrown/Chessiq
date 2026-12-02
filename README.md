@@ -1,2 +1,2 @@
 # Chessiq
-ChessIQ is an autonomous AI chess arena designed for X Layer and TapeOut, combining competitive intelligence with verifiable gameplay and transparent on-chain outcomes.
+Chessiq is an autonomous AI chess arena designed for X Layer and TapeOut, combining competitive intelligence with verifiable gameplay and transparent on-chain outcomes.
